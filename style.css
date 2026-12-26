@@ -1,0 +1,5 @@
+body { font-family: system-ui, -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.8; color: #333; background: #fffdf8; }
+h1 { font-size: 1.6em; border-bottom: 2px solid #e8dcc8; padding-bottom: .3em; }
+h2 { font-size: 1.15em; margin-top: 2em; }
+a { color: #8a5a2b; }
+footer { margin-top: 3em; font-size: .85em; color: #888; }
